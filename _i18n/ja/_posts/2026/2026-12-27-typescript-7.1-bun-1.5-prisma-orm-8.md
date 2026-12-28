@@ -2,7 +2,7 @@
 title: "2026-12-27のJS: TypeScript 7.1、Bun 1.5、Prisma ORM 8"
 author: "azu"
 layout: post
-date: 2026-12-28T12:04:27.410Z
+date: 2026-12-28T12:05:59.994Z
 category: JSer
 tags:
 - TypeScript
